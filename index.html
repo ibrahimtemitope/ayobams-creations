@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayobam Creations | Accredited CAC Agent & Business Compliance Services Nigeria</title>
+    <meta name="description" content="Accredited CAC agent in Nigeria. Business registration, TIN, SCUML, Trademark services. Fast, reliable, nationwide. Register your company with confidence.">
+    <meta name="keywords" content="CAC registration Nigeria, business registration, TIN, SCUML, trademark, company registration, accredited CAC agent, Nigeria business compliance">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        /* ═══════════════════════════════════════════════════════════════
+           CSS RESET & BASE
+           ═══════════════════════════════════════════════════════════════ */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --navy: #0f1f3d; --navy-light: #1a2f5c; --navy-deep: #0a1530;
+            --gold: #c9a84c; --gold-light: #e8d5a3; --gold-pale: #f5edd0;
+            --cream: #faf8f5; --white: #ffffff; --text: #1a1a2e;
+            --text-light: #6b7280; --text-muted: #9ca3af;
+            --success: #10b981; --success-light: #d1fae5;
+            --border: rgba(15, 31, 61, 0.08); --border-strong: rgba(15, 31, 61, 0.15);
+            --shadow-sm: 0 2px 8px rgba(15, 31, 61, 0.06);
+            --shadow: 0 4px 20px rgba(15, 31, 61, 0.08);
+            --shadow-lg: 0 12px 40px rgba(15, 31, 61, 0.12);
+            --shadow-xl: 0 24px 60px rgba(15, 31, 61, 0.15);
+            --radius-sm: 8px; --radius: 16px; --radius-lg: 24px;
+            --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; font-weight: 600; line-height: 1.15; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; display: block; }
+        button { border: none; background: none; cursor: pointer; font-family: inherit; }
+        ul, ol { list-style: none; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--cream); }
+        ::-webkit-scrollbar-thumb { background: var(--navy); border-radius: 100px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--navy-deep); }
+
+        /* Marquee */
+        .marquee-bar { background: var(--navy-deep); padding: 10px 0; overflow: hidden; white-space: nowrap; position: relative; z-index: 1001; }
+        .marquee-track { display: inline-flex; animation: marquee-scroll 35s linear infinite; }
+        .marquee-item { color: var(--gold-light); font-size: 0.7rem; font-weight: 500; letter-spacing: 2.5px; text-transform: uppercase; padding: 0 2.5rem; opacity: 0.85; }
+        .marquee-item::before { content: '◆'; margin-right: 2.5rem; opacity: 0.5; }
+        @keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* Navigation */
+        .nav { position: fixed; top: 38px; left: 0; right: 0; z-index: 1000; padding: 1rem 0; transition: var(--transition); }
+        .nav.scrolled { top: 0; background: rgba(250, 248, 245, 0.95); backdrop-filter: blur(20px) saturate(1.8); -webkit-backdrop-filter: blur(20px) saturate(1.8); border-bottom: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+        .nav-inner { max-width: 1280px; margin: 0 auto; padding: 0 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; color: var(--white); letter-spacing: 1px; transition: var(--transition); display: flex; align-items: center; gap: 0.6rem; }
+        .logo-icon { width: 36px; height: 36px; background: var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; color: var(--navy-deep); font-weight: 700; }
+        .logo span { color: var(--gold); font-style: italic; font-weight: 500; }
+        .nav.scrolled .logo { color: var(--navy-deep); }
+        .nav.scrolled .logo span { color: var(--gold); }
+        .nav-links { display: flex; align-items: center; gap: 2.5rem; }
+        .nav-link { font-size: 0.82rem; font-weight: 500; color: var(--gold-light); letter-spacing: 0.5px; position: relative; padding: 0.3rem 0; transition: var(--transition); }
+        .nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1.5px; background: var(--gold); transition: width 0.35s ease; }
+        .nav-link:hover { color: var(--gold); }
+        .nav-link:hover::after { width: 100%; }
+        .nav.scrolled .nav-link { color: var(--text); }
+        .nav.scrolled .nav-link:hover { color: var(--navy); }
+        .nav-cta { padding: 0.7rem 1.6rem; background: var(--gold); color: var(--navy-deep); font-size: 0.78rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; border-radius: 100px; transition: var(--transition); border: 1.5px solid var(--gold); }
+        .nav-cta:hover { background: transparent; color: var(--gold); }
+        .nav-toggle { display: none; width: 32px; height: 32px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; cursor: pointer; }
+        .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--gold); border-radius: 2px; transition: var(--transition); }
+        .nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .nav-toggle.active span:nth-child(2) { opacity: 0; }
+        .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+        /* Hero */
+        .hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; position: relative; overflow: hidden; background: var(--navy); }
+        .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 8rem 4rem 4rem 5rem; position: relative; background: var(--navy); }
+        .hero-label { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; }
+        .hero-label::before { content: ''; width: 30px; height: 1.5px; background: var(--gold); }
+        .hero-title { font-size: clamp(2.8rem, 5.5vw, 5rem); color: var(--white); margin-bottom: 1.5rem; line-height: 1.05; }
+        .hero-title em { font-style: italic; color: var(--gold); font-weight: 500; }
+        .hero-desc { font-size: 1.05rem; color: rgba(255,255,255,0.7); max-width: 460px; margin-bottom: 2.5rem; line-height: 1.7; font-weight: 400; }
+        .hero-actions { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 1rem 2.2rem; font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; border-radius: 100px; transition: var(--transition); cursor: pointer; }
+        .btn-primary { background: var(--gold); color: var(--navy-deep); border: 1.5px solid var(--gold); }
+        .btn-primary:hover { background: transparent; color: var(--gold); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+        .btn-ghost { background: transparent; color: var(--gold); border: 1.5px solid rgba(201, 168, 76, 0.4); }
+        .btn-ghost:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+        .hero-right { position: relative; background: var(--navy-light); display: flex; align-items: center; justify-content: center; padding: 3rem; overflow: hidden; }
+        .hero-right::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 20% 80%, rgba(201, 168, 76, 0.15) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(26, 47, 92, 0.4) 0%, transparent 50%); }
+        .hero-right::after { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); opacity: 0.6; }
+        .hero-stats { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; width: 85%; max-width: 400px; }
+        .stat-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201, 168, 76, 0.15); border-radius: var(--radius-sm); padding: 1.8rem 1.5rem; text-align: center; transition: var(--transition); backdrop-filter: blur(10px); }
+        .stat-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(201, 168, 76, 0.3); transform: translateY(-4px); }
+        .stat-num { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--gold); font-weight: 700; line-height: 1; margin-bottom: 0.5rem; }
+        .stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.6); letter-spacing: 1px; text-transform: uppercase; }
+        .hero-scroll { position: absolute; bottom: 2.5rem; left: 5rem; display: flex; align-items: center; gap: 0.8rem; color: rgba(255,255,255,0.4); font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; }
+        .hero-scroll-line { width: 1px; height: 40px; background: rgba(201, 168, 76, 0.3); position: relative; overflow: hidden; }
+        .hero-scroll-line::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 50%; background: var(--gold); animation: scroll-line 2s ease-in-out infinite; }
+        @keyframes scroll-line { 0%, 100% { transform: translateY(-100%); } 50% { transform: translateY(200%); } }
+
+        /* Section Labels */
+        .section-label { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; }
+        .section-label::before { content: ''; width: 24px; height: 1.5px; background: var(--gold); }
+        .section-title { font-size: clamp(2.2rem, 4.5vw, 3.8rem); color: var(--navy); margin-bottom: 1rem; line-height: 1.1; }
+        .section-title em { font-style: italic; color: var(--gold); font-weight: 500; }
+        .section-desc { font-size: 1.05rem; color: var(--text-light); max-width: 520px; line-height: 1.7; }
+
+        /* Trust Bar */
+        .trust-bar { background: var(--white); padding: 2.5rem 0; border-bottom: 1px solid var(--border); }
+        .trust-inner { max-width: 1280px; margin: 0 auto; padding: 0 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .trust-item { display: flex; align-items: center; gap: 0.8rem; font-size: 0.85rem; color: var(--text-light); font-weight: 500; }
+        .trust-icon { width: 40px; height: 40px; background: var(--success-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+
+        /* Services */
+        .services { padding: 7rem 0; background: var(--white); }
+        .services-inner { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+        .services-header { text-align: center; margin-bottom: 4rem; }
+        .services-header .section-label { justify-content: center; }
+        .services-header .section-label::before { display: none; }
+        .services-header .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+        .service-card { background: var(--cream); border: 1px solid var(--border); border-radius: var(--radius); padding: 2.5rem 2rem; transition: var(--transition-slow); cursor: pointer; position: relative; overflow: hidden; }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 0; background: var(--gold); transition: height 0.4s ease; }
+        .service-card:hover::before { height: 100%; }
+        .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); border-color: var(--border-strong); }
+        .service-icon { width: 56px; height: 56px; background: rgba(201, 168, 76, 0.1); border: 1px solid rgba(201, 168, 76, 0.2); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; margin-bottom: 1.5rem; transition: var(--transition); }
+        .service-card:hover .service-icon { background: var(--gold); transform: scale(1.1); }
+        .service-card h3 { font-size: 1.3rem; color: var(--navy); margin-bottom: 0.8rem; }
+        .service-card p { color: var(--text-light); font-size: 0.92rem; line-height: 1.7; margin-bottom: 1.2rem; }
+        .service-features { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .service-feature { padding: 0.35rem 0.8rem; background: rgba(201, 168, 76, 0.08); border: 1px solid rgba(201, 168, 76, 0.15); border-radius: 100px; font-size: 0.75rem; color: var(--text-light); font-weight: 500; }
+        .service-cta { margin-top: 1.5rem; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; font-weight: 600; color: var(--gold); letter-spacing: 0.5px; transition: var(--transition); }
+        .service-cta:hover { gap: 0.7rem; color: var(--navy); }
+
+        /* Process */
+        .process { padding: 7rem 0; background: var(--navy); position: relative; overflow: hidden; }
+        .process::before { content: ''; position: absolute; top: -30%; right: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.08) 0%, transparent 60%); }
+        .process::after { content: ''; position: absolute; bottom: -20%; left: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(26, 47, 92, 0.3) 0%, transparent 60%); }
+        .process-inner { max-width: 1280px; margin: 0 auto; padding: 0 2rem; position: relative; z-index: 1; }
+        .process-header { text-align: center; margin-bottom: 4rem; }
+        .process-header .section-label { color: var(--gold); justify-content: center; }
+        .process-header .section-label::before { background: var(--gold); }
+        .process-header .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .process-header .section-title { color: var(--white); }
+        .process-header .section-title em { color: var(--gold); }
+        .process-header .section-desc { color: rgba(255,255,255,0.6); margin: 0 auto; }
+        .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .step-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(201, 168, 76, 0.1); border-radius: var(--radius); padding: 2.5rem 1.5rem; text-align: center; transition: var(--transition); position: relative; }
+        .step-card:hover { background: rgba(255,255,255,0.06); border-color: rgba(201, 168, 76, 0.25); transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.2); }
+        .step-num { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--gold); opacity: 0.3; line-height: 1; font-weight: 700; margin-bottom: 1rem; }
+        .step-icon { width: 60px; height: 60px; background: rgba(201, 168, 76, 0.1); border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; font-size: 1.5rem; }
+        .step-card h3 { color: var(--gold); font-size: 1.2rem; margin-bottom: 0.6rem; }
+        .step-card p { color: rgba(255,255,255,0.6); font-size: 0.88rem; line-height: 1.7; }
+
+        /* Why Us */
+        .why { padding: 7rem 0; background: var(--white); }
+        .why-inner { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
+        .why-header { text-align: center; margin-bottom: 4rem; }
+        .why-header .section-label { justify-content: center; }
+        .why-header .section-label::before { display: none; }
+        .why-header .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .why-cards { display: flex; flex-direction: column; gap: 1rem; }
+        .why-card { background: var(--cream); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem 2.5rem; display: grid; grid-template-columns: 70px 1fr; gap: 1.5rem; align-items: center; transition: var(--transition); cursor: default; }
+        .why-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); transform: translateX(6px); }
+        .why-num { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--gold); opacity: 0.25; line-height: 1; font-weight: 600; }
+        .why-card h4 { font-size: 1.25rem; color: var(--navy); margin-bottom: 0.4rem; }
+        .why-card p { color: var(--text-light); font-size: 0.95rem; line-height: 1.7; }
+
+        /* Pricing */
+        .pricing { padding: 7rem 0; background: var(--cream); }
+        .pricing-inner { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+        .pricing-header { text-align: center; margin-bottom: 4rem; }
+        .pricing-header .section-label { justify-content: center; }
+        .pricing-header .section-label::before { display: none; }
+        .pricing-header .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .pricing-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 2.5rem 2rem; transition: var(--transition-slow); position: relative; overflow: hidden; }
+        .pricing-card.featured { border-color: var(--gold); transform: scale(1.02); box-shadow: var(--shadow-lg); }
+        .pricing-card.featured::before { content: 'MOST POPULAR'; position: absolute; top: 1rem; right: -2.5rem; background: var(--gold); color: var(--navy-deep); padding: 0.3rem 2.5rem; font-size: 0.65rem; font-weight: 700; letter-spacing: 1px; transform: rotate(45deg); }
+        .pricing-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+        .pricing-card.featured:hover { transform: scale(1.02) translateY(-8px); }
+        .pricing-icon { width: 56px; height: 56px; background: rgba(201, 168, 76, 0.1); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.5rem; }
+        .pricing-card h3 { font-size: 1.2rem; color: var(--navy); margin-bottom: 0.5rem; }
+        .pricing-desc { font-size: 0.88rem; color: var(--text-light); margin-bottom: 1.5rem; line-height: 1.6; }
+        .pricing-price { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--navy); font-weight: 700; line-height: 1; margin-bottom: 0.3rem; }
+        .pricing-price span { font-size: 0.85rem; color: var(--text-light); font-weight: 400; font-family: 'DM Sans', sans-serif; }
+        .pricing-note { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+        .pricing-features { list-style: none; margin-bottom: 2rem; }
+        .pricing-features li { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0; font-size: 0.88rem; color: var(--text-light); border-bottom: 1px solid var(--border); }
+        .pricing-features li:last-child { border-bottom: none; }
+        .pricing-features li::before { content: '✓'; color: var(--success); font-weight: 700; font-size: 0.9rem; }
+        .pricing-btn { display: block; width: 100%; padding: 0.9rem; background: var(--navy); color: var(--gold); text-align: center; border-radius: 100px; font-size: 0.82rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; transition: var(--transition); border: 1.5px solid var(--navy); }
+        .pricing-btn:hover { background: transparent; color: var(--navy); }
+        .pricing-card.featured .pricing-btn { background: var(--gold); color: var(--navy-deep); border-color: var(--gold); }
+        .pricing-card.featured .pricing-btn:hover { background: transparent; color: var(--gold); }
+
+        /* FAQ */
+        .faq { padding: 7rem 0; background: var(--white); }
+        .faq-inner { max-width: 800px; margin: 0 auto; padding: 0 2rem; }
+        .faq-header { text-align: center; margin-bottom: 4rem; }
+        .faq-header .section-label { justify-content: center; }
+        .faq-header .section-label::before { display: none; }
+        .faq-header .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .faq-item { border-bottom: 1px solid var(--border); padding: 1.5rem 0; }
+        .faq-question { display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-size: 1.05rem; font-weight: 600; color: var(--navy); transition: var(--transition); }
+        .faq-question:hover { color: var(--gold); }
+        .faq-toggle { width: 28px; height: 28px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--gold); transition: var(--transition); flex-shrink: 0; margin-left: 1rem; }
+        .faq-item.active .faq-toggle { transform: rotate(45deg); background: var(--gold); color: var(--navy-deep); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; }
+        .faq-item.active .faq-answer { max-height: 300px; padding-top: 1rem; }
+        .faq-answer p { color: var(--text-light); font-size: 0.95rem; line-height: 1.7; }
+
+        /* Testimonials */
+        .testimonials { padding: 7rem 0; background: var(--navy); position: relative; overflow: hidden; }
+        .testimonials::before { content: ''; position: absolute; top: -40%; left: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.06) 0%, transparent 60%); }
+        .testimonials-inner { max-width: 1000px; margin: 0 auto; padding: 0 2rem; position: relative; z-index: 1; }
+        .testimonials-header { text-align: center; margin-bottom: 4rem; }
+        .testimonials-header .section-label { color: var(--gold); justify-content: center; }
+        .testimonials-header .section-label::before { background: var(--gold); }
+        .testimonials-header .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .testimonials-header .section-title { color: var(--white); }
+        .testimonials-header .section-title em { color: var(--gold); }
+        .testimonials-scroll { display: flex; gap: 1.5rem; overflow-x: auto; padding: 1rem 0.5rem 2rem; scroll-snap-type: x mandatory; scrollbar-width: none; }
+        .testimonials-scroll::-webkit-scrollbar { display: none; }
+        .testimonial-card { flex: 0 0 340px; scroll-snap-align: start; background: rgba(255,255,255,0.04); border: 1px solid rgba(201, 168, 76, 0.1); border-radius: var(--radius); padding: 2.5rem 2rem; transition: var(--transition); }
+        .testimonial-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(201, 168, 76, 0.2); transform: translateY(-4px); }
+        .testimonial-stars { color: var(--gold); font-size: 1.1rem; margin-bottom: 1rem; letter-spacing: 2px; }
+        .testimonial-text { color: rgba(255,255,255,0.8); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.5rem; font-style: italic; }
+        .testimonial-author { display: flex; align-items: center; gap: 1rem; }
+        .testimonial-avatar { width: 44px; height: 44px; background: rgba(201, 168, 76, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--gold); }
+        .testimonial-author div strong { color: var(--gold); font-size: 0.95rem; display: block; }
+        .testimonial-author div span { color: rgba(255,255,255,0.5); font-size: 0.8rem; }
+
+        /* Contact */
+        .contact { padding: 7rem 0; background: var(--cream); position: relative; overflow: hidden; }
+        .contact::before { content: ''; position: absolute; top: -40%; left: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.06) 0%, transparent 60%); }
+        .contact-inner { max-width: 900px; margin: 0 auto; padding: 0 2rem; text-align: center; position: relative; z-index: 1; }
+        .contact-inner .section-label { justify-content: center; }
+        .contact-inner .section-label::before { display: none; }
+        .contact-inner .section-label::after { content: ''; width: 24px; height: 1.5px; background: var(--gold); margin-left: 0.6rem; }
+        .contact-inner .section-title { color: var(--navy); }
+        .contact-inner .section-title em { color: var(--gold); }
+        .contact-inner .section-desc { color: var(--text-light); margin: 0 auto 3rem; }
+        .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 3rem; }
+        .contact-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem 1.5rem; transition: var(--transition); }
+        .contact-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); transform: translateY(-4px); }
+        .contact-icon { width: 56px; height: 56px; background: rgba(201, 168, 76, 0.1); border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; font-size: 1.4rem; }
+        .contact-card strong { display: block; color: var(--navy); font-size: 0.72rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 0.5rem; }
+        .contact-card span { color: var(--text-light); font-size: 0.95rem; }
+        .contact-cta .btn-primary { background: var(--gold); color: var(--navy-deep); border-color: var(--gold); padding: 1.1rem 2.5rem; font-size: 0.9rem; }
+        .contact-cta .btn-primary:hover { background: transparent; color: var(--gold); }
+
+        /* Footer */
+        .footer { background: var(--navy-deep); border-top: 1px solid rgba(201, 168, 76, 0.08); padding: 3rem 2rem; text-align: center; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--gold); letter-spacing: 1px; margin-bottom: 0.5rem; }
+        .footer p { color: rgba(255,255,255,0.4); font-size: 0.88rem; }
+        .footer-copy { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); font-size: 0.78rem; color: rgba(255,255,255,0.3); }
+        .footer-links { display: flex; justify-content: center; gap: 2rem; margin-top: 1rem; margin-bottom: 1.5rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); font-size: 0.85rem; transition: var(--transition); }
+        .footer-links a:hover { color: var(--gold); }
+
+        /* Animations */
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero { grid-template-columns: 1fr; }
+            .hero-left { padding: 7rem 3rem 3rem; text-align: center; align-items: center; }
+            .hero-desc { margin-left: auto; margin-right: auto; }
+            .hero-actions { justify-content: center; }
+            .hero-right { min-height: 40vh; padding: 2rem; }
+            .hero-stats { width: 70%; max-width: 350px; }
+            .hero-scroll { display: none; }
+            .services-grid { grid-template-columns: 1fr; }
+            .process-steps { grid-template-columns: repeat(2, 1fr); }
+            .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+            .contact-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            html { font-size: 15px; }
+            .nav { top: 36px; }
+            .nav-inner { padding: 0 1.25rem; }
+            .nav-links { display: none; position: fixed; top: 70px; left: 0; right: 0; background: rgba(250, 248, 245, 0.98); backdrop-filter: blur(20px); flex-direction: column; padding: 2rem; gap: 1.5rem; border-bottom: 1px solid var(--border); box-shadow: var(--shadow-lg); }
+            .nav-links.active { display: flex; }
+            .nav-cta { display: none; }
+            .nav-toggle { display: flex; }
+            .hero-left { padding: 6rem 1.5rem 2.5rem; }
+            .hero-title { font-size: clamp(2.2rem, 8vw, 3.5rem); }
+            .hero-actions { flex-direction: column; width: 100%; }
+            .btn { width: 100%; justify-content: center; }
+            .hero-right { min-height: 35vh; padding: 1.5rem; }
+            .hero-stats { width: 85%; gap: 1rem; }
+            .stat-card { padding: 1.5rem 1rem; }
+            .stat-num { font-size: 1.8rem; }
+            .trust-inner { justify-content: center; text-align: center; }
+            .trust-item { flex-direction: column; text-align: center; }
+            .services-inner { padding: 0 1.25rem; }
+            .service-card { padding: 2rem 1.5rem; }
+            .process-steps { grid-template-columns: 1fr; }
+            .pricing-grid { grid-template-columns: 1fr; }
+            .pricing-card.featured { transform: none; }
+            .pricing-card.featured:hover { transform: translateY(-8px); }
+            .pricing-card.featured::before { display: none; }
+            .why-inner { padding: 0 1.25rem; }
+            .why-card { grid-template-columns: 1fr; text-align: center; padding: 1.8rem; }
+            .why-num { font-size: 3rem; margin-bottom: 0.5rem; }
+            .contact-inner { padding: 0 1.25rem; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer { padding: 2.5rem 1.25rem; }
+            .footer-links { flex-direction: column; gap: 1rem; }
+        }
+        @media (max-width: 480px) {
+            .hero-title { font-size: 2.2rem; }
+            .section-title { font-size: 2rem; }
+            .hero-stats { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Marquee Bar -->
+    <div class="marquee-bar">
+        <div class="marquee-track">
+            <span class="marquee-item">Accredited CAC Agent</span>
+            <span class="marquee-item">Business Registration</span>
+            <span class="marquee-item">TIN Processing</span>
+            <span class="marquee-item">SCUML Certificate</span>
+            <span class="marquee-item">Trademark Registration</span>
+            <span class="marquee-item">Nationwide Service</span>
+            <span class="marquee-item">Fast & Reliable</span>
+            <span class="marquee-item">Accredited CAC Agent</span>
+            <span class="marquee-item">Business Registration</span>
+            <span class="marquee-item">TIN Processing</span>
+            <span class="marquee-item">SCUML Certificate</span>
+            <span class="marquee-item">Trademark Registration</span>
+            <span class="marquee-item">Nationwide Service</span>
+            <span class="marquee-item">Fast & Reliable</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon">A</div>
+                Ayobam <span>Creations</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#process" class="nav-link">How It Works</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="https://wa.me/2348168622521" class="nav-cta" target="_blank">Get Started</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <div class="hero-label">Accredited CAC Agent — Nigeria</div>
+            <h1 class="hero-title">Register Your<br>Business <em>With Confidence</em></h1>
+            <p class="hero-desc">Accredited CAC agent providing business registration, TIN, SCUML, and trademark services across Nigeria. Fast, reliable, and fully compliant.</p>
+            <div class="hero-actions">
+                <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20want%20to%20register%20my%20business%20with%20CAC." class="btn btn-primary" target="_blank">💬 Start on WhatsApp</a>
+                <a href="#services" class="btn btn-ghost">Explore Services →</a>
+            </div>
+            <div class="hero-scroll">
+                <div class="hero-scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-num">500+</div>
+                    <div class="stat-label">Businesses Registered</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">100%</div>
+                    <div class="stat-label">CAC Accredited</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">36</div>
+                    <div class="stat-label">States Covered</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">24h</div>
+                    <div class="stat-label">Fast Response</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="trust-inner">
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <span>Accredited by CAC</span>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <span>100% Legal Compliance</span>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <span>Nationwide Coverage</span>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <span>Fast Processing</span>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <span>Secure & Confidential</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="services-inner">
+            <div class="services-header reveal">
+                <div class="section-label">Our Services</div>
+                <h2 class="section-title">Complete Business<br><em>Compliance Solutions</em></h2>
+                <p class="section-desc">From business registration to trademark protection, we handle every step of your compliance journey with professionalism and speed.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon">📋</div>
+                    <h3>CAC Business Registration</h3>
+                    <p>Full business name registration with the Corporate Affairs Commission. We handle Business Name (BN), Limited Liability Company (LTD), and Incorporated Trustee (IT) registrations.</p>
+                    <div class="service-features">
+                        <span class="service-feature">Business Name</span>
+                        <span class="service-feature">Limited Company</span>
+                        <span class="service-feature">Incorporated Trustee</span>
+                        <span class="service-feature">Annual Returns</span>
+                    </div>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20want%20to%20register%20my%20business%20with%20CAC." class="service-cta" target="_blank">Get Started →</a>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon">💳</div>
+                    <h3>TIN (Tax ID Number)</h3>
+                    <p>Tax Identification Number processing for individuals and businesses. Essential for opening corporate accounts, bidding for contracts, and tax compliance.</p>
+                    <div class="service-features">
+                        <span class="service-feature">Individual TIN</span>
+                        <span class="service-feature">Company TIN</span>
+                        <span class="service-feature">VAT Registration</span>
+                        <span class="service-feature">Tax Clearance</span>
+                    </div>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20need%20TIN%20processing%20services." class="service-cta" target="_blank">Apply Now →</a>
+                </div>
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="service-icon">🛡️</div>
+                    <h3>SCUML Certificate</h3>
+                    <p>Special Control Unit Against Money Laundering registration. Mandatory for businesses in designated non-financial sectors to comply with AML regulations.</p>
+                    <div class="service-features">
+                        <span class="service-feature">New Registration</span>
+                        <span class="service-feature">Renewal</span>
+                        <span class="service-feature">Compliance Advisory</span>
+                        <span class="service-feature">Documentation</span>
+                    </div>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20need%20SCUML%20certificate%20services." class="service-cta" target="_blank">Register →</a>
+                </div>
+                <div class="service-card reveal reveal-delay-4">
+                    <div class="service-icon">™️</div>
+                    <h3>Trademark Registration</h3>
+                    <p>Protect your brand identity with trademark registration. We handle search, application, and prosecution of trademarks with the Nigerian Trademarks Registry.</p>
+                    <div class="service-features">
+                        <span class="service-feature">Trademark Search</span>
+                        <span class="service-feature">Application Filing</span>
+                        <span class="service-feature">Logo Protection</span>
+                        <span class="service-feature">Brand Advisory</span>
+                    </div>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20want%20to%20register%20a%20trademark." class="service-cta" target="_blank">Protect Brand →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="process">
+        <div class="process-inner">
+            <div class="process-header reveal">
+                <div class="section-label">How It Works</div>
+                <h2 class="section-title">Simple <em>4-Step</em> Process</h2>
+                <p class="section-desc">Getting your business compliant has never been easier. We guide you through every step with transparency and speed.</p>
+            </div>
+            <div class="process-steps">
+                <div class="step-card reveal">
+                    <div class="step-num">01</div>
+                    <div class="step-icon">💬</div>
+                    <h3>Consultation</h3>
+                    <p>Reach out via WhatsApp. Tell us what you need — we'll advise on the best structure and requirements.</p>
+                </div>
+                <div class="step-card reveal reveal-delay-1">
+                    <div class="step-num">02</div>
+                    <div class="step-icon">📄</div>
+                    <h3>Documentation</h3>
+                    <p>We guide you on required documents. You send them via WhatsApp or email — simple and secure.</p>
+                </div>
+                <div class="step-card reveal reveal-delay-2">
+                    <div class="step-num">03</div>
+                    <div class="step-icon">⚡</div>
+                    <h3>Processing</h3>
+                    <p>We handle all submissions with CAC, FIRS, and relevant agencies. You track progress in real-time.</p>
+                </div>
+                <div class="step-card reveal reveal-delay-3">
+                    <div class="step-num">04</div>
+                    <div class="step-icon">📨</div>
+                    <h3>Delivery</h3>
+                    <p>Receive your certificate and documents digitally. Physical copies delivered nationwide if needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why" id="why">
+        <div class="why-inner">
+            <div class="why-header reveal">
+                <div class="section-label">Why Choose Us</div>
+                <h2 class="section-title">Built on <em>Trust & Expertise</em></h2>
+            </div>
+            <div class="why-cards">
+                <div class="why-card reveal">
+                    <div class="why-num">01</div>
+                    <div>
+                        <h4>Accredited & Verified</h4>
+                        <p>We are officially accredited by the Corporate Affairs Commission. Your business is in safe, qualified hands with full legal backing.</p>
+                    </div>
+                </div>
+                <div class="why-card reveal reveal-delay-1">
+                    <div class="why-num">02</div>
+                    <div>
+                        <h4>Fast Turnaround</h4>
+                        <p>Most registrations complete within 3-7 working days. We prioritize speed without compromising accuracy or compliance standards.</p>
+                    </div>
+                </div>
+                <div class="why-card reveal reveal-delay-2">
+                    <div class="why-num">03</div>
+                    <div>
+                        <h4>Nationwide Coverage</h4>
+                        <p>Wherever you are in Nigeria — Lagos, Abuja, Kano, Port Harcourt, or any state — we serve you with the same dedication and efficiency.</p>
+                    </div>
+                </div>
+                <div class="why-card reveal reveal-delay-3">
+                    <div class="why-num">04</div>
+                    <div>
+                        <h4>End-to-End Support</h4>
+                        <p>From consultation to certificate delivery, we handle everything. No hidden fees, no surprises — just professional service you can count on.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-inner">
+            <div class="pricing-header reveal">
+                <div class="section-label">Pricing</div>
+                <h2 class="section-title">Transparent <em>Pricing</em></h2>
+                <p class="section-desc">No hidden fees. No surprises. Get a clear breakdown of costs before you commit. Contact us for custom quotes based on your specific needs.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card reveal reveal-delay-1">
+                    <div class="pricing-icon">📋</div>
+                    <h3>Business Name</h3>
+                    <p class="pricing-desc">Perfect for sole proprietors and small businesses starting out.</p>
+                    <div class="pricing-price">₦25,000 <span>starting</span></div>
+                    <p class="pricing-note">Includes CAC filing fees & our service charge</p>
+                    <ul class="pricing-features">
+                        <li>Business Name Search</li>
+                        <li>Registration Filing</li>
+                        <li>Certificate of Registration</li>
+                        <li>Status Report</li>
+                        <li>Digital Delivery</li>
+                    </ul>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20want%20to%20register%20a%20Business%20Name." class="pricing-btn" target="_blank">Get Started</a>
+                </div>
+                <div class="pricing-card featured reveal">
+                    <div class="pricing-icon">🏢</div>
+                    <h3>Limited Company</h3>
+                    <p class="pricing-desc">For entrepreneurs ready to scale with a corporate structure.</p>
+                    <div class="pricing-price">₦65,000 <span>starting</span></div>
+                    <p class="pricing-note">Includes CAC filing fees, stamp duty & our service charge</p>
+                    <ul class="pricing-features">
+                        <li>Company Name Search</li>
+                        <li>Memorandum & Articles</li>
+                        <li>Certificate of Incorporation</li>
+                        <li>Status Report</li>
+                        <li>Company Seal Design</li>
+                        <li>Digital Delivery</li>
+                    </ul>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20want%20to%20register%20a%20Limited%20Company." class="pricing-btn" target="_blank">Get Started</a>
+                </div>
+                <div class="pricing-card reveal reveal-delay-2">
+                    <div class="pricing-icon">📦</div>
+                    <h3>Compliance Bundle</h3>
+                    <p class="pricing-desc">Complete package for businesses that need everything at once.</p>
+                    <div class="pricing-price">₦85,000 <span>starting</span></div>
+                    <p class="pricing-note">Save money by bundling services together</p>
+                    <ul class="pricing-features">
+                        <li>Company Registration</li>
+                        <li>TIN Processing</li>
+                        <li>SCUML Certificate</li>
+                        <li>All Certificates</li>
+                        <li>Priority Processing</li>
+                        <li>1-Year Support</li>
+                    </ul>
+                    <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20want%20the%20Compliance%20Bundle%20package." class="pricing-btn" target="_blank">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="faq-inner">
+            <div class="faq-header reveal">
+                <div class="section-label">FAQ</div>
+                <h2 class="section-title">Common <em>Questions</em></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        How long does CAC business registration take?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Business Name registration typically takes 3-5 working days. Limited Company registration takes 5-10 working days, depending on CAC workload and document completeness. We keep you updated at every stage.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-1">
+                    <div class="faq-question">
+                        What documents do I need to register my business?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For Business Name: valid ID, passport photo, and proposed business names (2-3 options). For Limited Company: ID of directors, passport photos, residential address, and share structure details. We guide you through everything via WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-2">
+                    <div class="faq-question">
+                        What is SCUML and do I need it?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>SCUML stands for Special Control Unit Against Money Laundering. It's mandatory for businesses in designated non-financial sectors (hotels, real estate, dealers in precious metals, etc.) to register with EFCC. We help determine if your business needs it and handle the full registration.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-3">
+                    <div class="faq-question">
+                        Can you register a business for me in another state?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We serve all 36 states in Nigeria. CAC registration is centralized, so location doesn't matter. We handle everything remotely via WhatsApp and email, then deliver your certificates digitally or physically to any address.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        What is the difference between Business Name and Limited Company?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A Business Name (BN) is simpler, cheaper, and suitable for sole proprietors. A Limited Company (LTD) is a separate legal entity, offers liability protection, and is better for raising capital, contracts, and credibility. We can advise which suits your goals.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-1">
+                    <div class="faq-question">
+                        Do you handle trademark registration too?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We handle trademark search, application filing, and prosecution with the Nigerian Trademarks Registry. Protecting your brand name and logo is crucial — we make the process straightforward and affordable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-inner">
+            <div class="testimonials-header reveal">
+                <div class="section-label">Testimonials</div>
+                <h2 class="section-title">Trusted by <em>Entrepreneurs</em></h2>
+            </div>
+            <div class="testimonials-scroll">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Ayobam Creations made my company registration so smooth. From consultation to getting my certificate, everything was handled professionally. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">👤</div>
+                        <div>
+                            <strong>Adebola K.</strong>
+                            <span>Lagos, Nigeria</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"I needed SCUML registration urgently for a contract bid. They delivered within days and kept me updated throughout. Excellent service!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">👤</div>
+                        <div>
+                            <strong>Fatima S.</strong>
+                            <span>Abuja, Nigeria</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Got my TIN and business name registered in one week. The WhatsApp communication was seamless. Will definitely use their services again."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">👤</div>
+                        <div>
+                            <strong>Chinedu O.</strong>
+                            <span>Port Harcourt, Nigeria</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Professional, fast, and affordable. They registered my trademark and handled all the paperwork. My brand is now fully protected."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">👤</div>
+                        <div>
+                            <strong>Amina B.</strong>
+                            <span>Kano, Nigeria</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="contact-inner">
+            <div class="reveal">
+                <div class="section-label">Get in Touch</div>
+                <h2 class="section-title">Let's Get Your Business<br><em>Registered Today</em></h2>
+                <p class="section-desc">Ready to make your business official? Reach out now and let's discuss your registration needs. Response within minutes.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card reveal">
+                    <div class="contact-icon">📱</div>
+                    <strong>WhatsApp</strong>
+                    <span>+234 816 862 2521</span>
+                </div>
+                <div class="contact-card reveal reveal-delay-1">
+                    <div class="contact-icon">📍</div>
+                    <strong>Service Area</strong>
+                    <span>All 36 States + FCT</span>
+                </div>
+                <div class="contact-card reveal reveal-delay-2">
+                    <div class="contact-icon">⚡</div>
+                    <strong>Response Time</strong>
+                    <span>Usually within minutes</span>
+                </div>
+            </div>
+            <div class="contact-cta reveal">
+                <a href="https://wa.me/2348168622521?text=Assalamu%20Alaykum!%20I%20visited%20your%20website%20and%20I%27m%20interested%20in%20your%20services." class="btn btn-primary" target="_blank">💬 Chat on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">Ayobam Creations</div>
+        <p>Accredited CAC Agent | Business Registration & Compliance Services — Nigeria</p>
+        <div class="footer-links">
+            <a href="#services">Services</a>
+            <a href="#process">How It Works</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© 2026 Ayobam Creations. All rights reserved. | Accredited by CAC Nigeria</p>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile menu toggle
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Scroll reveal
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -60px 0px'
+        });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                });
+
+                // Open clicked if wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
